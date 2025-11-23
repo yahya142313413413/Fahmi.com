@@ -1,0 +1,563 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #000000;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+  color: black;
+  font-family: "Stack Sans Text", sans-serif;
+  font-size: 60px;
+}
+/* 
+h2 {
+  font-family: "Stack Sans Text", sans-serif;
+} */
+
+body {
+  background: #f9f8f6;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  padding: 1rem 5%;
+  margin-top: 30px;
+  margin-left: 25%;
+  background-color: #f4f4f4;
+  box-shadow: 1px 1px 15px rgb(187, 187, 187);
+  border-radius: 20px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.nav-link li a:hover{
+  border-bottom: 2px solid #000;
+  transition: all 0.1s ease-in-out;
+}
+
+.nav-link {
+  list-style-type: none;
+  display: flex;
+  gap: 6rem;
+  margin-right: 60px;
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+.nav-link li a {
+  font-family: "Stack Sans Text", sans-serif;
+  font-weight: 300;
+  margin-left: 10px;
+}
+
+#active-nav {
+  border-bottom: 2px solid #000;
+}
+
+p {
+  font-family: "Stack Sans Text", sans-serif;
+  font-weight: 200;
+}
+
+#asal {
+  font-family: "Stack Sans Text", sans-serif;
+  font-weight: 300;
+  /* position: ; */
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.nama-ahli {
+  position: absolute;
+  top: 200px;
+  left: 30px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.profile {
+  width: 500px;
+  position: absolute;
+  left: 700px;
+  top: 100px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.kata-kt {
+  width: 240px;
+  text-align: center;
+  border-radius: 10px;
+  height: 20px;
+  background-color: rgb(203, 201, 201);
+  position: absolute;
+  top: 160px;
+  left: 20px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.kata-experiences {
+  position: absolute;
+  left: 30px;
+  top: 330px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.ahli-1{
+  font-size: 35px;
+  position: absolute;
+  top: 87px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.kota-keterangan {
+  position: absolute;
+  top: 415px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  /* justify-content: ; */
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.lokasi {
+  position: relative;
+  top: 1px;
+  width: 30px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.semua-kata {
+  position: absolute;
+  left: 90px;
+  top: 1px;
+  width: 600px;
+}
+
+.hire-cv {
+  position: relative;
+  top: 450px;
+  left: 20px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.hire {
+  padding: 10px;
+  width: 90px;
+  border: none;
+  border-radius: 10px;
+  background-color: #000000;
+  color: #f4f4f4;
+  transition: all 0.3s ease-in-out;
+}
+
+.hire:hover {
+  background: #f4f4f4;
+  color: #000;
+  border: 2px solid #000;
+}
+
+.CV {
+  padding: 10px;
+  width: 130px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  color: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+.CV:hover {
+  background: #000;
+  color: #f4f4f4;
+}
+
+.garis1 {
+  width: 550px;
+  height: 4px;
+  background-color: #e4e3e3;
+  color: #000;
+  position: absolute;
+  border: none;
+  border-radius: 10px;
+  top: 510px;
+  left: 10px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.follow {
+  position: absolute;
+  top: 540px;
+  left: 20px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.img-follow {
+  position: absolute;
+  top: 529px;
+  left: 100px;
+  width: 45px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+.git-follow {
+  position: absolute;
+  top: 540px;
+  left: 150px;
+  width: 20px;
+  animation: fadeIn 1s ease-in-out forwards;
+  opacity: 0;
+}
+
+/* .ubah-theme{
+  height: 55px;
+  width: 54px;
+  border-radius: 80px;
+  position: relative;
+  left: 89%;
+  bottom:50px;
+  background: #f4f4f4;
+  border: 1.9px solid #000;
+  box-shadow: 1px 1px 15px rgb(187, 187, 187);
+}
+
+.logo-theme{
+  width: 36px;
+} */
+
+/* .gantiWarna{
+  color: #000;
+  background-color: #f4f4f4;
+} */
+
+/* halaman2 awal */
+#halaman2 {
+  position: absolute;
+  top: 1220px;
+}
+
+
+
+.aitem-atas {
+  position: relative;
+  top: 10px;
+}
+
+.petunjuk {
+  position: relative;
+  bottom: 500px;
+}
+
+.judul-halaman {
+  position: absolute;
+  bottom: 320px;
+}
+
+.garis2 {
+  width: 590px;
+  height: 4px;
+  background-color: #e4e3e3;
+  color: #000;
+  position: absolute;
+  bottom: 300px;
+  left: 8px;
+  border: none;
+  border-radius: 10px;
+}
+
+.kata-about {
+  position: absolute;
+  bottom: 220px;
+  left: 5px;
+}
+
+.mahir {
+  font-size: 39px;
+  position: relative;
+  bottom: 140px;
+}
+
+.kotak-semua-2{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  right: 40px;
+  top: 1px;
+}
+
+.kotak1 {
+  width: 350px;
+  height: 120px;
+  text-align: center;
+  border: 2px solid #000;
+  border-radius: 10px;
+  position: relative;
+  bottom: 50px;
+  transition: all 0.2s ease-in-out;
+}
+
+.kotak1:hover {
+  transform: translateY(-5px);
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.kotak2:hover {
+  transform: translateY(-5px);
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.kotak3 {
+  width: 200px;
+  height: 120px;
+  text-align: center;
+  border: 2.1px solid #000;
+  border-radius: 10px;
+  position: relative;
+  bottom: 50px;
+  margin-left: 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+.kotak3:hover {
+  transform: translateY(-5px);
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.profile2 {
+  width: 500px;
+  position: absolute;
+  left: 740px;
+  bottom: 1px;
+}
+/* halaman2 akhir */
+
+/* halaman3 awal */
+#halaman3 {
+  position: absolute;
+  top: 1490px;
+}
+
+.judul-halaman3 {
+  text-align: center;
+  font-size: 30px;
+}
+
+.kata-atas3 {
+  position: relative;
+  left: 260px;
+}
+
+.kata-project {
+  text-align: center;
+}
+
+.kotak-1-project {
+  width: 360px;
+  height: 490px;
+  background: #e4e4e4;
+  position: absolute;
+  top: 130px;
+  left: 25px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.img-project1 {
+  width: 300px;
+  position: absolute;
+  top: 100px;
+  left: 30px;
+}
+
+.kata-kotak1-project {
+  font-size: 15px;
+}
+
+.kata-bawah-project {
+  position: absolute;
+  top: 300px;
+  left: 20px;
+}
+
+.judul-kotak1-project {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.kotak-html {
+  position: absolute;
+  top: 410px;
+  left: 40px;
+  background: #cad8ff;
+  color: #0046ff;
+  height: 25px;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kotak-CSS {
+  position: absolute;
+  top: 410px;
+  left: 40px;
+  background: #cad8ff;
+  color: #0046ff;
+  height: 25px;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 80px;
+}
+
+.kotak-JS {
+  position: absolute;
+  top: 410px;
+  left: 40px;
+  background: #cad8ff;
+  color: #0046ff;
+  height: 25px;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 150px;
+}
+
+.kotak-2-project {
+  width: 360px;
+  height: 490px;
+  background: #e4e4e4;
+  position: absolute;
+  top: 130px;
+  left: 410px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.kotak-3-project {
+  width: 360px;
+  height: 490px;
+  background: #e4e4e4;
+  position: absolute;
+  top: 130px;
+  right: 1px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 15px rgb(115, 115, 115);
+}
+
+.petunjuk3{
+  position: absolute;
+  bottom: 75px;
+  left:266px;
+}
+
+.kotak-semua{
+position: absolute;
+left: 80px;
+}
+/* halaman3 akhir */
+
+footer{
+  background-color: #000;
+  position: absolute;
+  top: 2300px;
+  width: 100%;
+  height: 300px;
+  z-index: -1;
+}
+
+.ft-el{
+  color: #fff;
+  position: relative;
+  top: 100px;
+
+}
+
+.wa{
+  color: #f4f4f4;
+  position: absolute;
+  left: 250px;
+  top: 70px;
+}
+
+.judul-fr{
+  color: #f4f4f4;
+  font-size: 40px;
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.garis-ft{
+  width: 1000px;
+  left: 130px;
+  background: #f4f4f4;
+  position: absolute;
+  top: 250px;
+}
+
+.ct-ft{
+  color: rgb(181, 181, 181);
+  position: absolute;
+  left: 250px;
+  top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ft-el{
+position: absolute;
+top: 127px;
+left: 270px;
+}
+
+.footer-ig{
+   width: 45px;
+}
+
+.img-gmail{
+   width: 35px;
+   position: absolute;
+   left: 240px;
+   top: 120px;
+}
+
+.img-wa{
+   width: 25px;
+   position: absolute;
+   top: 1px;
+   right: 150px;
+
+}
